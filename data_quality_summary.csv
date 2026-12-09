@@ -1,0 +1,7 @@
+issue,rows_affected
+exact_duplicate_row,2
+invalid_quantity,2
+missing_sales_ngn,1
+missing_satisfaction_rating,1
+duplicate_extra_row,1
+satisfaction_rating_outside_1_to_5,1

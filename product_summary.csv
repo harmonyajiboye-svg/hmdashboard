@@ -1,0 +1,5 @@
+product,transactions,total_reported_sales_ngn,total_units_sold,avg_reported_sales_ngn,avg_quantity,share_of_reported_sales_pct
+Laptop,14,6300000,14,450000.0,1.0,54.973821989528794
+Phone,18,3420000,27,190000.0,1.5,29.84293193717277
+Tablet,12,1440000,16,120000.0,1.3333333333333333,12.56544502617801
+Headphones,12,300000,27,25000.0,2.25,2.6178010471204187

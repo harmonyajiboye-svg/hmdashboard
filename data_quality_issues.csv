@@ -1,0 +1,9 @@
+source_row_number,issue,column,raw_value
+8,missing_sales_ngn,sales_ngn,nan
+14,missing_satisfaction_rating,satisfaction_rating,nan
+44,exact_duplicate_row,business_columns,
+45,exact_duplicate_row,business_columns,
+45,duplicate_extra_row,business_columns,
+46,invalid_quantity,quantity,0
+47,invalid_quantity,quantity,-1
+48,satisfaction_rating_outside_1_to_5,satisfaction_rating,6.0

@@ -1,0 +1,9 @@
+check,result,detail
+raw_rows_equal_cleaned_rows,PASS,"raw=60, cleaned=60"
+analysis_sales_all_present,PASS,missing=0
+analysis_quantity_positive_integer,PASS,rows=56
+analysis_dates_valid,PASS,date_range=2026-01-03 to 2026-04-30
+analysis_no_duplicate_extra,PASS,duplicate_extra_rows=0
+monthly_total_matches_analysis,PASS,"monthly_sum=11460000.00, analysis_sum=11460000.00"
+product_total_matches_analysis,PASS,"product_sum=11460000.00, analysis_sum=11460000.00"
+region_total_matches_analysis,PASS,"region_sum=11460000.00, analysis_sum=11460000.00"
